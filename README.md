@@ -38,3 +38,13 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/Yoon965/Yoon965/main/assets/stats-2026.svg" alt="Jeongyoon's 2026 GitHub Stats — PRs 129건 · Issues 96건 · Projects 5개 완주 (Backend)" width="100%" />
 </div>
+
+### 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yoon965/Yoon965/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yoon965/Yoon965/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake eating Jeongyoon's GitHub contributions" src="https://raw.githubusercontent.com/Yoon965/Yoon965/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
