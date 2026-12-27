@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-label="Jeongyoon's GitHub — JAVA · SPRING BOOT BACKEND DEVELOPER">
+  <style>
+    /* typing reveal: cream cover shrinks right-to-left, 18 characters over 2.16s */
+    .cover {
+      animation: reveal 2.16s steps(18, end) 0.5s both;
+    }
+    /* cursor follows the typing head, then blinks */
+    .cursor {
+      animation: cursorMove 2.16s steps(18, end) 0.5s both, cursorBlink 1s linear 2.66s infinite;
+    }
+    @keyframes reveal {
+      from { transform: translate(628px, 0px) scaleX(1) translate(-628px, 0px); }
+      to   { transform: translate(628px, 0px) scaleX(0) translate(-628px, 0px); }
+    }
+    @keyframes cursorMove {
+      from { transform: translateX(0px); }
+      to   { transform: translateX(376px); }
+    }
+    @keyframes cursorBlink {
+      0%, 49.9% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cover { display: none; }
+      .cursor { animation: none; transform: translateX(376px); }
+    }
+  </style>
+  <defs>
+    <pattern id="stripe" width="56" height="168" patternUnits="userSpaceOnUse" x="8">
+      <rect x="0" y="0" width="56" height="168" fill="#8BB9E0"/>
+      <rect x="0" y="0" width="4.5" height="168" fill="#FFFDF8"/>
+      <rect x="4.5" y="0" width="11" height="168" fill="#9E1F2A"/>
+      <rect x="9.25" y="0" width="1.5" height="168" fill="#FFFDF8"/>
+      <rect x="15.5" y="0" width="4.5" height="168" fill="#FFFDF8"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="880" height="168" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- vintage blanket stripes -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="880" height="168" fill="url(#stripe)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="166.5" rx="13.25" fill="none" stroke="#7DA8CD" stroke-width="1.5"/>
+
+  <!-- centered stitched cream label patch -->
+  <rect x="170" y="32" width="540" height="104" rx="12" fill="#FFFDF8" stroke="#9E1F2A" stroke-width="2"/>
+  <rect x="178" y="40" width="524" height="88" rx="8" fill="none" stroke="#C98A90" stroke-width="1.2" stroke-dasharray="4 3.5"/>
+
+  <!-- typed title -->
+  <text x="440" y="86" text-anchor="middle" textLength="372" lengthAdjust="spacing"
+        font-family="Georgia, 'Times New Roman', 'Noto Serif CJK KR', 'Noto Serif', serif"
+        font-size="36" font-weight="700" fill="#9E1F2A">Jeongyoon's GitHub</text>
+  <rect class="cover" x="252" y="52" width="376" height="46" fill="#FFFDF8"/>
+  <rect class="cursor" x="252" y="54" width="3.6" height="42" rx="1.8" fill="#9E1F2A"/>
+
+  <!-- subtitle -->
+  <text x="440" y="115" text-anchor="middle"
+        font-family="'Helvetica Neue', Arial, 'Noto Sans CJK KR', sans-serif"
+        font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#223F63">JAVA · SPRING BOOT BACKEND DEVELOPER</text>
+</svg>

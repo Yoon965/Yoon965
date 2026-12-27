@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="216" viewBox="0 0 880 216" role="img" aria-label="Jeongyoon's 2026 GitHub Stats — PRs 129건 · Issues 96건 · Projects 5개 완주 (Backend)">
+  <defs>
+    <pattern id="stripe" width="56" height="216" patternUnits="userSpaceOnUse" x="8">
+      <rect x="0" y="0" width="56" height="216" fill="#8BB9E0"/>
+      <rect x="0" y="0" width="4.5" height="216" fill="#FFFDF8"/>
+      <rect x="4.5" y="0" width="11" height="216" fill="#9E1F2A"/>
+      <rect x="9.25" y="0" width="1.5" height="216" fill="#FFFDF8"/>
+      <rect x="15.5" y="0" width="4.5" height="216" fill="#FFFDF8"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="880" height="216" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="880" height="216" fill="#FFFDF8"/>
+    <!-- blanket stripe ribbon -->
+    <rect x="0" y="0" width="880" height="22" fill="url(#stripe)"/>
+    <rect x="0" y="22" width="880" height="1.5" fill="#9E1F2A" opacity="0.35"/>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="214.5" rx="13.25" fill="none" stroke="#B8D3EC" stroke-width="1.5"/>
+
+  <!-- title -->
+  <text x="40" y="70" font-family="Georgia, 'Times New Roman', 'Noto Serif CJK KR', 'Noto Serif', serif"
+        font-size="25" font-weight="700" fill="#9E1F2A">Jeongyoon's 2026 GitHub Stats</text>
+  <line x1="40" y1="85" x2="640" y2="85" stroke="#C98A90" stroke-width="1.2" stroke-dasharray="4 3.5"/>
+
+  <!-- stats -->
+  <text x="40" y="126" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"
+        font-size="19" font-weight="700" fill="#1F2328">PRs: <tspan fill="#9E1F2A">129건</tspan><tspan fill="#656D76"> · </tspan>Issues: <tspan fill="#9E1F2A">96건</tspan></text>
+  <text x="40" y="162" font-family="'Helvetica Neue', Arial, 'Noto Sans CJK KR', 'Noto Sans KR', sans-serif"
+        font-size="16" font-weight="500" fill="#223F63">Projects: <tspan font-weight="700">5개 완주 (Backend)</tspan></text>
+
+  <!-- mini blanket swatch -->
+  <g transform="rotate(-3 770 112)">
+    <rect x="702" y="52" width="136" height="120" rx="12" fill="url(#stripe)" stroke="#9E1F2A" stroke-width="1.6"/>
+    <rect x="709" y="59" width="122" height="106" rx="8" fill="none" stroke="#FFFDF8" stroke-width="1.2" stroke-dasharray="4 3.5"/>
+  </g>
+</svg>
